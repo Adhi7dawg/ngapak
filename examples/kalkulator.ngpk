@@ -1,0 +1,19 @@
+# Kalkulator sederhana
+tampilna("=== Kalkulator Ngapak ===")
+a = desimal(lebokna("Angka pertama: "))
+op = lebokna("Operator (+ - * /): ")
+b = desimal(lebokna("Angka kedua: "))
+
+nek op == "+":
+    tampilna("Hasil:", a + b)
+utawa_yen op == "-":
+    tampilna("Hasil:", a - b)
+utawa_yen op == "*":
+    tampilna("Hasil:", a * b)
+utawa_yen op == "/":
+    nek b == 0:
+        tampilna("Ora kena dibagi nol")
+    liyane:
+        tampilna("Hasil:", a / b)
+liyane:
+    tampilna("Operator ora dikenal")

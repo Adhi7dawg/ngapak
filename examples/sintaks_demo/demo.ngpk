@@ -1,0 +1,25 @@
+kang math impor sqrt sebage akar
+tampilna(akar(16))
+
+kelas Kucing:
+    fungsi __init__(self, jeneng):
+        self.jeneng = jeneng
+
+    fungsi sapa(self):
+        tampilna("Halo, aku", self.jeneng)
+
+Kucing("Mimi").sapa()
+
+x = laka
+tampilna(x)
+
+kang io impor StringIO
+karo StringIO("isi file") sebage f:
+    tampilna(f.read())
+
+jajal:
+    terbit ValueError("bahaya")
+kecuali ValueError sebage e:
+    tampilna("kena:", e)
+akhire:
+    tampilna("beres")

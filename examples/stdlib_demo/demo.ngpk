@@ -1,0 +1,16 @@
+# Perlu "stdlib": true di ngapak.json (sudah ada di folder ini)
+impor matematika
+
+angka = daftar([5, 2, 9, 1])
+tampilna(urutna(angka))
+tampilna(paling_gedhe(angka), paling_cilik(angka))
+tampilna(jumlah(angka))
+tampilna(mutlak(-7))
+tampilna(bulatna(3.14159, 2))
+tampilna(matematika.sqrt(16))
+
+kata = "a,b,c".pisah(",")
+tampilna("-".gabung(kata))
+
+angka.tambah(10)
+tampilna(angka)

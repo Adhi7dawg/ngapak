@@ -1,0 +1,11 @@
+# Contoh pertama Ngapak
+jenenge = lebokna("Jenengmu sapa? ")
+tampilna("Halo,", jenenge)
+
+nggo i ing rentang(3):
+    tampilna("Baris ke-", i)
+
+nek dawa(jenenge) > 5:
+    tampilna("Jenengmu dawa")
+liyane:
+    tampilna("Jenengmu cendhak")

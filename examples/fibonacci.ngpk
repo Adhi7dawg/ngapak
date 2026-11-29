@@ -1,0 +1,7 @@
+fungsi fib(n):
+    nek n < 2:
+        balekno n
+    balekno fib(n - 1) + fib(n - 2)
+
+nggo i ing rentang(10):
+    tampilna(fib(i))

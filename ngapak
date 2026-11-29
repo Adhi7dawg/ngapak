@@ -1,0 +1,9 @@
+#!/usr/bin/env sh
+# Launcher: ./ngapak run program.ngpk
+SELF="$(readlink -f "$0" 2>/dev/null || echo "$0")"
+DIR="$(cd "$(dirname "$SELF")" && pwd)"
+if command -v python3 >/dev/null 2>&1; then
+    exec python3 "$DIR/ngapak.py" "$@"
+else
+    exec python "$DIR/ngapak.py" "$@"
+fi

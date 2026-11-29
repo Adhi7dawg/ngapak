@@ -1,0 +1,3 @@
+impor alat
+
+tampilna(alat.tambahna(2, 3))

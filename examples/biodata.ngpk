@@ -1,0 +1,9 @@
+jeneng = lebokna("Jeneng: ")
+umur = bunder(lebokna("Umur: "))
+
+tampilna("Halo,", jeneng)
+
+nek umur >= 17:
+    tampilna("Status: dewasa")
+liyane:
+    tampilna("Status: durung dewasa")

@@ -1,0 +1,2 @@
+tampilna("Sebelum error")
+tampilna(1 / 0)
